@@ -5,10 +5,10 @@
 If you are writing code that integrates Online Payments with this SDK, read the agent skill
 for this SDK version first and use the code it shows. Do not write SDK calls from memory.
 
-- Online: https://raw.githubusercontent.com/Online-Payments/sdk-java/11.1.0/skills/online-payments/SKILL.md
+- Online: https://raw.githubusercontent.com/Online-Payments/sdk-java/11.1.1/skills/online-payments/SKILL.md
 
 The skill is in this repository at `skills/online-payments/`.
-The skill matches SDK version 11.1.0. If your installed version is different, use the skill
+The skill matches SDK version 11.1.1. If your installed version is different, use the skill
 from the tag of your installed version.
 
 ## Working on this SDK
